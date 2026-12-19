@@ -1,0 +1,222 @@
+[
+    {
+        "question": "How do I give my function more RAM?",
+        "gold_heading": "Function Memory Size",
+        "answer_keywords": [
+            "memorySize"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What is the default memory in the Serverless Framework?",
+        "gold_heading": "Function Memory Size",
+        "answer_keywords": [
+            "1024"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What is the longest a function is allowed to run?",
+        "gold_heading": "Function Timeout",
+        "answer_keywords": [
+            "900"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I set a 5 minute timeout for one function?",
+        "gold_heading": "Function Timeout",
+        "answer_keywords": [
+            "300"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I read a secret from SSM into my environment variables?",
+        "gold_heading": "Environment Variables in Serverless",
+        "answer_keywords": [
+            "ssm"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I update just one function without a full deploy?",
+        "gold_heading": "Deploying a Single Function",
+        "answer_keywords": [
+            "deploy function"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "Which API Gateway type is cheaper, HTTP API or REST API?",
+        "gold_heading": "HTTP API vs REST API",
+        "answer_keywords": [
+            "HTTP API"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I read the id from a URL like /users/{id}?",
+        "gold_heading": "Path Parameters",
+        "answer_keywords": [
+            "pathParameters"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I stop browser CORS errors on my API?",
+        "gold_heading": "Enabling CORS",
+        "answer_keywords": [
+            "cors"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "Why does my API request fail when my Lambda job runs for a long time?",
+        "gold_heading": "API Gateway Timeout Limit",
+        "answer_keywords": [
+            "API Gateway"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What permissions does my function have by default?",
+        "gold_heading": "Default Execution Role",
+        "answer_keywords": [
+            "log"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I allow my function to read from DynamoDB?",
+        "gold_heading": "Adding Permissions with iam.role.statements",
+        "answer_keywords": [
+            "statements"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I give each function its own IAM role?",
+        "gold_heading": "Per-Function Roles",
+        "answer_keywords": [
+            "serverless-iam-roles-per-function"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I create a Lambda function with Terraform?",
+        "gold_heading": "Basic Example",
+        "answer_keywords": [
+            "aws_lambda_function"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What is the default timeout in Terraform?",
+        "gold_heading": "memory_size and timeout Arguments",
+        "answer_keywords": [
+            "3 seconds"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I set memory for a Lambda in Terraform?",
+        "gold_heading": "memory_size and timeout Arguments",
+        "answer_keywords": [
+            "memory_size"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I pass environment variables to a Lambda in Terraform?",
+        "gold_heading": "Environment Variables in Terraform",
+        "answer_keywords": [
+            "variables"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What does source_code_hash do?",
+        "gold_heading": "Basic Example",
+        "answer_keywords": [
+            "redeploy"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What is AWSLambdaBasicExecutionRole?",
+        "gold_heading": "IAM Execution Role in Terraform",
+        "answer_keywords": [
+            "log"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What does invoke_arn do?",
+        "gold_heading": "Attributes Reference",
+        "answer_keywords": [
+            "API Gateway"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What is serverless-iam-roles-per-function?",
+        "gold_heading": "Per-Function Roles",
+        "answer_keywords": [
+            "plugin"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What is the iamRoleStatements property?",
+        "gold_heading": "Adding Permissions with iam.role.statements",
+        "answer_keywords": [
+            "deprecated"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "What does image_uri do?",
+        "gold_heading": "Required Arguments",
+        "answer_keywords": [
+            "image"
+        ],
+        "should_answer": true
+    },
+    {
+        "question": "How do I enable provisioned concurrency?",
+        "gold_heading": null,
+        "answer_keywords": [],
+        "should_answer": false
+    },
+    {
+        "question": "How do I put my Lambda function inside a VPC?",
+        "gold_heading": null,
+        "answer_keywords": [],
+        "should_answer": false
+    },
+    {
+        "question": "How do I add Lambda layers to my function?",
+        "gold_heading": null,
+        "answer_keywords": [],
+        "should_answer": false
+    },
+    {
+        "question": "How do I deploy a Lambda function with the AWS CDK?",
+        "gold_heading": null,
+        "answer_keywords": [],
+        "should_answer": false
+    },
+    {
+        "question": "How do I bake sourdough bread?",
+        "gold_heading": null,
+        "answer_keywords": [],
+        "should_answer": false
+    },
+    {
+        "question": "What is the capital of France?",
+        "gold_heading": null,
+        "answer_keywords": [],
+        "should_answer": false
+    }
+]

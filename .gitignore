@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+chroma_db/
+chroma_lc/
+agent_eval_cache.json
+.DS_Store
+.vscode/
+node_modules/
+dist/
