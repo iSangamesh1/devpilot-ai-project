@@ -5,7 +5,7 @@ from pydantic import BaseModel
 from langgraph.types import Command
 
 # if your approval file has a different name, change this import
-from agent_tool_human_approval import _stream
+from agent import _stream
 
 api = FastAPI(title="DevPilot AI")
 

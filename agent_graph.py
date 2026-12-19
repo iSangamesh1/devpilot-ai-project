@@ -6,7 +6,7 @@ from langchain_core.tools import tool
 from langgraph.graph import StateGraph, START, END
 import re  # this is for chatgpt response in generate
 
-from lc_rag import retriever, prompt, format_docs
+from retrieval import retriever, prompt, format_docs
 
 load_dotenv()
 llm = ChatGroq(model=os.getenv(
